@@ -6,8 +6,8 @@ We are a four-person software engineering team building **Strata**, a full-stack
 
 - **Web Application:** [strata-dk.duckdns.org](https://strata-dk.duckdns.org)
 - **API Documentation (Swagger UI):** [strata-dk.duckdns.org/docs](https://strata-dk.duckdns.org/docs)
-- **Main Repository:** [AI-Powered-Smart-Inventory-and-Sales-Forecasting-System](https://github.com/team-strata09/AI-Powered-Smart-Inventory-and-Sales-Forecasting-System)
-- **Latest Release:** [v1.0.0](https://github.com/team-strata09/AI-Powered-Smart-Inventory-and-Sales-Forecasting-System/releases/tag/v1.0.0)
+- **Main Repository:** [Strata-AI-Powered-Smart-Inventory-and-Sales-Forecasting-System](https://github.com/team-strata09/Strata-AI-Powered-Smart-Inventory-and-Sales-Forecasting-System)
+- **Latest Release:** [v1.0.0](https://github.com/team-strata09/Strata-AI-Powered-Smart-Inventory-and-Sales-Forecasting-System/releases/tag/v1.0.0)
 
 ### Engineering Team
 
